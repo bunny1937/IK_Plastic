@@ -1,0 +1,187 @@
+.section {
+  padding: 80px 0;
+  border-top: 1px solid var(--line);
+}
+.inner {
+  width: min(calc(100% - 32px), 1260px);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+.label {
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.76rem;
+  margin-bottom: 14px;
+}
+.text h2 {
+  font-family: "Instrument Serif", serif;
+  font-size: clamp(2rem, 5.5vw, 4.4rem);
+  line-height: 1;
+  font-weight: 400;
+  margin: 0 0 20px;
+}
+.text p {
+  color: var(--muted);
+  line-height: 1.8;
+  font-size: 1.02rem;
+}
+.badgeGrid {
+  display: flex;
+  gap: 28px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.68);
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  padding: 32px 28px 22px;
+  text-align: center;
+  min-width: 160px;
+}
+.badgeCol {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+}
+.logoCard {
+  background: #ffffff;
+  border: 1px solid #d4d4d4;
+  border-radius: 20px;
+  padding: 28px 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow:
+    0 1px 0 #cccccc,
+    0 2px 0 #c4c4c4,
+    0 3px 0 #bcbcbc,
+    0 4px 0 #b4b4b4,
+    0 6px 0 #acacac,
+    0 10px 28px rgba(0, 0, 0, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  width: 100%;
+  max-width: 340px;
+}
+.logoImg {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+.isoWrap {
+  width: 100%;
+  max-width: 420px;
+  background: transparent;
+}
+.isoImg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.badge span {
+  font-weight: 700;
+  font-size: 0.92rem;
+  margin-bottom: 6px;
+}
+.badge p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+@media (max-width: 960px) {
+  .inner { grid-template-columns: 1fr; gap: 32px; }
+  .section { padding: 64px 0; }
+}
+@media (max-width: 768px) {
+  .inner {
+    grid-template-columns: 1fr;
+  }
+  .badgeGrid {
+    gap: 16px;
+  }
+  .logoCard {
+    max-width: 100%;
+  }
+  .isoWrap {
+    max-width: 100%;
+  }
+}
+@media (max-width: 720px) {
+  .section { padding: 48px 0; }
+  .text h2 { font-size: clamp(1.8rem, 7vw, 3rem); }
+  .badge { padding: 24px 20px 16px; min-width: 130px; border-radius: 22px; }
+  .logoCard { padding: 22px 28px; border-radius: 16px; }
+}
+@media (max-width: 680px) {
+  .text h2 { font-size: clamp(1.7rem, 7.5vw, 2.8rem); }
+  .text p { font-size: 0.96rem; }
+}
+@media (max-width: 540px) {
+  .section { padding: 36px 0; }
+  .text h2 { font-size: clamp(1.5rem, 8vw, 2.4rem); }
+  .text p { font-size: 0.92rem; }
+  .badge { padding: 18px 16px 14px; min-width: 110px; border-radius: 18px; }
+  .badge span { font-size: 0.84rem; }
+  .badge p { font-size: 0.72rem; }
+  .logoCard { padding: 18px 22px; border-radius: 14px; }
+  .badgeGrid { gap: 12px; }
+}
+@media (max-width: 480px) {
+  .text h2 { font-size: clamp(1.4rem, 9vw, 2.2rem); }
+  .label { font-size: 0.7rem; }
+  .badge { padding: 14px 12px; min-width: 90px; border-radius: 16px; }
+  .badge span { font-size: 0.78rem; }
+  .badge p { font-size: 0.68rem; }
+  .logoCard { padding: 16px 18px; border-radius: 12px; max-width: 280px; }
+  .badgeCol { gap: 14px; }
+}
+@media (max-width: 360px) {
+  .section { padding: 28px 0; }
+  .text h2 { font-size: clamp(1.2rem, 10vw, 1.9rem); }
+  .text p { font-size: 0.86rem; margin-bottom: 16px; }
+  .badge { padding: 12px 10px; min-width: 76px; border-radius: 14px; }
+  .badge span { font-size: 0.72rem; }
+  .badge p { font-size: 0.64rem; }
+  .badgeGrid { gap: 8px; }
+  .logoCard { padding: 14px 16px; border-radius: 10px; }
+  .badgeCol { gap: 10px; }
+}
+@media (max-width: 280px) {
+  .text h2 { font-size: clamp(1rem, 11vw, 1.5rem); }
+  .text p { font-size: 0.8rem; }
+  .badge { padding: 10px 8px; min-width: 64px; border-radius: 12px; }
+  .badge span { font-size: 0.66rem; }
+  .badge p { font-size: 0.6rem; }
+  .badgeGrid { gap: 6px; }
+  .logoCard { padding: 10px 12px; border-radius: 8px; }
+  .section { padding: 20px 0; }
+}
+@media (max-width: 220px) {
+  .text h2 { font-size: clamp(0.9rem, 12vw, 1.3rem); }
+  .badge { padding: 8px 6px; min-width: 54px; border-radius: 10px; }
+  .badge span { font-size: 0.6rem; }
+  .badge p { font-size: 0.56rem; }
+  .badgeGrid { gap: 4px; }
+  .logoCard { padding: 8px 10px; border-radius: 7px; }
+  .section { padding: 16px 0; }
+}
+@media (max-width: 180px) {
+  .text h2 { font-size: 0.82rem; }
+  .text p { font-size: 0.7rem; line-height: 1.6; }
+  .badge { padding: 6px 4px; min-width: 44px; border-radius: 8px; }
+  .badge span { font-size: 0.56rem; margin-bottom: 3px; }
+  .badge p { font-size: 0.52rem; }
+  .badgeGrid { gap: 4px; }
+  .logoCard { padding: 6px 8px; border-radius: 6px; }
+  .badgeCol { gap: 6px; }
+  .section { padding: 12px 0; }
+}

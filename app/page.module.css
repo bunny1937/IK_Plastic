@@ -1,0 +1,311 @@
+.home {
+  padding-bottom: 12px;
+}
+.storyBlock,
+.visualNarrative,
+.principlesSection,
+.ctaSection {
+  width: min(calc(100% - 32px), 1260px);
+  margin: 0 auto;
+}
+.storyBlock {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  gap: 40px;
+  padding: 90px 0;
+}
+.label {
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.76rem;
+  margin-bottom: 16px;
+}
+.storyBlock h2,
+.rightPanel h2,
+.sectionHead h2,
+.ctaSection h2,
+.heroTitle {
+  margin: 0;
+  font-family: "Instrument Serif", serif;
+  font-size: clamp(2.6rem, 5vw, 4.7rem);
+  line-height: 0.98;
+  font-weight: 400;
+}
+.storyBlock p,
+.rightPanel p,
+.principlesGrid p,
+.ctaSection p {
+  color: var(--muted);
+  line-height: 1.8;
+  font-size: 1.02rem;
+}
+.visualNarrative {
+  align-items: stretch;
+}
+.leftPanel {
+  overflow: hidden;
+  border-radius: 34px;
+  min-height: 760px;
+}
+.leftPanel img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.rightPanel {
+  background: rgba(255, 255, 255, 0.62);
+  border: 1px solid var(--line);
+  border-radius: 34px;
+  padding: 34px;
+}
+.materialGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 30px;
+}
+.materialGrid article,
+.principlesGrid article {
+  background: rgba(255, 255, 255, 0.56);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: 22px;
+}
+.materialGrid span {
+  display: inline-flex;
+  width: 42px;
+  height: 42px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent);
+  margin-bottom: 18px;
+}
+.materialGrid h3,
+.principlesGrid h3 {
+  margin: 0 0 10px;
+  font-size: 1.2rem;
+}
+.inlineLink,
+.ctaButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 0 22px;
+  border-radius: 999px;
+  margin-top: 28px;
+  border: 1px solid var(--line);
+}
+.inlineLink {
+  background: #fff;
+}
+.principlesSection {
+  padding: 96px 0;
+}
+.sectionHead {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+.principlesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.ctaSection {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: center;
+  padding: 36px;
+  margin-top: 4rem;
+  background: linear-gradient(
+    135deg,
+    rgba(81, 122, 75, 0.12),
+    rgba(255, 255, 255, 0.5)
+  );
+  border: 1px solid var(--line);
+  border-radius: 34px;
+}
+.ctaButton {
+  background: var(--accent);
+  color: #fff;
+  margin-top: 0;
+  white-space: nowrap;
+}
+@media (max-width: 960px) {
+  .storyBlock {
+    grid-template-columns: 1fr;
+    padding: 60px 0;
+  }
+  .principlesGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .ctaSection {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 28px;
+  }
+}
+@media (max-width: 900px) {
+  .storyBlock,
+  .visualNarrative,
+  .sectionHead,
+  .principlesGrid,
+  .ctaSection {
+    grid-template-columns: 1fr;
+    display: grid;
+  }
+  .materialGrid,
+  .principlesGrid {
+    grid-template-columns: 1fr;
+  }
+  .leftPanel {
+    min-height: 380px;
+  }
+}
+@media (max-width: 720px) {
+  .storyBlock { padding: 48px 0; gap: 28px; }
+  .storyBlock h2,
+  .rightPanel h2,
+  .sectionHead h2,
+  .ctaSection h2,
+  .heroTitle {
+    font-size: clamp(2rem, 8vw, 3.2rem);
+  }
+  .leftPanel { min-height: 300px; border-radius: 24px; }
+  .rightPanel { border-radius: 24px; padding: 24px; }
+  .principlesSection { padding: 64px 0; }
+  .ctaSection { padding: 24px; border-radius: 24px; }
+}
+@media (max-width: 680px) {
+  .storyBlock { padding: 40px 0; }
+  .materialGrid article,
+  .principlesGrid article { padding: 18px; border-radius: 20px; }
+  .storyBlock p,
+  .rightPanel p,
+  .principlesGrid p,
+  .ctaSection p { font-size: 0.96rem; }
+}
+@media (max-width: 540px) {
+  .storyBlock { padding: 32px 0; gap: 20px; }
+  .leftPanel { min-height: 240px; }
+  .rightPanel { padding: 18px; }
+  .materialGrid { gap: 10px; }
+  .materialGrid span { width: 36px; height: 36px; }
+  .principlesSection { padding: 48px 0; }
+  .inlineLink,
+  .ctaButton { min-height: 46px; padding: 0 18px; }
+  .ctaSection { padding: 20px; gap: 16px; }
+}
+@media (max-width: 480px) {
+  .storyBlock h2,
+  .rightPanel h2,
+  .sectionHead h2,
+  .ctaSection h2,
+  .heroTitle {
+    font-size: clamp(1.8rem, 9vw, 2.8rem);
+  }
+  .label { font-size: 0.7rem; }
+  .materialGrid h3,
+  .principlesGrid h3 { font-size: 1.05rem; }
+  .storyBlock p,
+  .rightPanel p,
+  .principlesGrid p,
+  .ctaSection p { font-size: 0.92rem; line-height: 1.7; }
+  .leftPanel { min-height: 200px; border-radius: 20px; }
+  .rightPanel { border-radius: 20px; padding: 16px; }
+  .materialGrid article,
+  .principlesGrid article { padding: 16px; border-radius: 18px; }
+  .ctaSection { border-radius: 20px; padding: 18px; }
+}
+@media (max-width: 360px) {
+  .storyBlock { padding: 24px 0; gap: 16px; }
+  .storyBlock h2,
+  .rightPanel h2,
+  .sectionHead h2,
+  .ctaSection h2,
+  .heroTitle {
+    font-size: clamp(1.6rem, 10vw, 2.4rem);
+  }
+  .leftPanel { min-height: 160px; border-radius: 16px; }
+  .rightPanel { border-radius: 16px; padding: 14px; }
+  .materialGrid span { width: 32px; height: 32px; }
+  .materialGrid h3,
+  .principlesGrid h3 { font-size: 0.98rem; }
+  .principlesSection { padding: 36px 0; }
+  .inlineLink,
+  .ctaButton { min-height: 42px; font-size: 0.88rem; }
+  .ctaSection { padding: 14px; gap: 12px; border-radius: 16px; margin-top: 2rem; }
+}
+@media (max-width: 280px) {
+  .storyBlock h2,
+  .rightPanel h2,
+  .sectionHead h2,
+  .ctaSection h2,
+  .heroTitle {
+    font-size: clamp(1.4rem, 11vw, 2rem);
+    line-height: 1.05;
+  }
+  .storyBlock { padding: 20px 0; gap: 12px; }
+  .leftPanel { min-height: 130px; border-radius: 14px; }
+  .rightPanel { padding: 12px; border-radius: 14px; }
+  .materialGrid { gap: 8px; }
+  .materialGrid article,
+  .principlesGrid article { padding: 12px; border-radius: 14px; }
+  .storyBlock p,
+  .rightPanel p,
+  .principlesGrid p,
+  .ctaSection p { font-size: 0.86rem; }
+  .principlesSection { padding: 28px 0; }
+  .ctaSection { padding: 12px; }
+  .inlineLink,
+  .ctaButton { min-height: 38px; padding: 0 14px; font-size: 0.82rem; }
+}
+@media (max-width: 220px) {
+  .storyBlock h2,
+  .rightPanel h2,
+  .sectionHead h2,
+  .ctaSection h2,
+  .heroTitle {
+    font-size: clamp(1.2rem, 12vw, 1.7rem);
+  }
+  .storyBlock { padding: 16px 0; gap: 10px; }
+  .leftPanel { min-height: 110px; border-radius: 12px; }
+  .rightPanel { padding: 10px; border-radius: 12px; }
+  .materialGrid article,
+  .principlesGrid article { padding: 10px; border-radius: 12px; }
+  .principlesSection { padding: 24px 0; }
+  .inlineLink,
+  .ctaButton { min-height: 34px; padding: 0 12px; font-size: 0.78rem; }
+}
+@media (max-width: 180px) {
+  .storyBlock h2,
+  .rightPanel h2,
+  .sectionHead h2,
+  .ctaSection h2,
+  .heroTitle {
+    font-size: 1.1rem;
+    line-height: 1.1;
+  }
+  .storyBlock { padding: 12px 0; gap: 8px; }
+  .leftPanel { min-height: 90px; border-radius: 10px; }
+  .rightPanel { padding: 8px; border-radius: 10px; }
+  .materialGrid { gap: 6px; }
+  .materialGrid article,
+  .principlesGrid article { padding: 8px; border-radius: 10px; }
+  .storyBlock p,
+  .rightPanel p,
+  .principlesGrid p,
+  .ctaSection p { font-size: 0.78rem; line-height: 1.6; }
+  .principlesSection { padding: 18px 0; }
+  .ctaSection { padding: 8px; gap: 8px; border-radius: 12px; }
+  .inlineLink,
+  .ctaButton { min-height: 30px; padding: 0 10px; font-size: 0.72rem; }
+}
