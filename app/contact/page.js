@@ -201,7 +201,7 @@ export default function ContactPage() {
           <h2>India-wide Network</h2>
           <p>
             500+ suppliers · 100+ customers · pan-India supply chain. ISO
-            9001:2015 &amp; ISO 14001:2015 certified quality on every batch.
+            9001:2015 certified quality on every batch.
           </p>
         </article>
       </section>

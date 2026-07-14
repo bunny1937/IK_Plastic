@@ -7,7 +7,7 @@ const stats = [
   { value: 500, suffix: "+", label: "Suppliers", type: "count" },
   { value: 100, suffix: "+", label: "Customers", type: "count" },
   { value: "PAN India", suffix: "", label: "Nationwide Reach", type: "text" },
-  { value: "ISO", suffix: "", label: "9001:2015 / 14001:2015", type: "text" },
+  { value: "ISO", suffix: "", label: "9001:2015", type: "text" },
 ];
 function CountUp({ end, suffix = "" }) {
   const [count, setCount] = useState(0);
@@ -87,7 +87,6 @@ export default function Hero() {
           <div className={styles.isoBlock}>
             <span className={styles.isoMain}>ISO</span>
             <span className={styles.isoSub}>9001:2015</span>
-            <span className={styles.isoSub}>14001:2015</span>
           </div>
           <p className={styles.sideText}>
             Quality and environmental management standards aligned with premium

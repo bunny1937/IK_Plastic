@@ -9,7 +9,7 @@ export default function Certifications() {
           <h2>Quality verified at every stage of production.</h2>
           <p>
             IK PLASTIC holds ISO 9001:2015 for quality management systems and
-            ISO 14001:2015 for environmental management — ensuring every granule
+            environmental management — ensuring every granule
             batch meets international performance and sustainability standards.
           </p>
         </div>
@@ -17,7 +17,7 @@ export default function Certifications() {
           <div className={styles.isoWrap}>
             <Image
               src="/iso.jpeg"
-              alt="ISO 9001:2015 & ISO 14001:2015 Certified"
+              alt="ISO 9001:2015 Certified"
               width={600}
               height={600}
               className={styles.isoImg}

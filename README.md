@@ -1,6 +1,6 @@
 # IK Plastic
 
-Official marketing website for **IK Plastic** — a recycling-led plastic granule manufacturing brand based in Kolkata, India. IK Plastic produces virgin-grade-equivalent recycled granules for manufacturers across India, backed by ISO 9001:2015 (quality management) and ISO 14001:2015 (environmental management) certification.
+Official marketing website for **IK Plastic** — a recycling-led plastic granule manufacturing brand based in Kolkata, India. IK Plastic produces virgin-grade-equivalent recycled granules for manufacturers across India, backed by ISO 9001:2015 (quality management) certification.
 
 > Recycled granules, refined for modern manufacturing.
 
@@ -52,7 +52,7 @@ public/
 - Facebook: [IK Plastic](https://www.facebook.com/share/18fzJciQo8/?mibextid=wwXIfr)
 - YouTube: [@ikplastic6455](https://youtube.com/@ikplastic6455)
 - Location: [Google Maps — IK Plastic, Kolkata](https://www.google.com/maps/search/?api=1&query=IK+PLASTIC+Kolkata)
-- Certifications: ISO 9001:2015, ISO 14001:2015
+- Certifications: ISO 9001:2015.
 
 ## Installation
 
